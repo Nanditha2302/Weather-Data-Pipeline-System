@@ -1,0 +1,38 @@
+2026-12-01 04:58:15,806 | INFO     | weather.database | Schema ready at /home/claude/weather_pipeline/database/weather_data.db
+2026-12-01 04:58:16,414 | INFO     | weather.etl | Run 1 success: loaded=10815 dup=0 rejected=0 failed=0 (0.45s)
+2026-12-01 04:58:17,012 | INFO     | weather.etl | Run 2 success: loaded=10815 dup=0 rejected=0 failed=0 (0.43s)
+2026-12-01 04:58:17,610 | INFO     | weather.etl | Run 3 success: loaded=10815 dup=0 rejected=0 failed=0 (0.44s)
+2026-12-01 04:58:18,247 | INFO     | weather.etl | Run 4 success: loaded=10815 dup=0 rejected=0 failed=0 (0.47s)
+2026-12-01 04:58:18,896 | INFO     | weather.etl | Run 5 success: loaded=10815 dup=0 rejected=0 failed=0 (0.48s)
+2026-12-01 04:58:19,512 | INFO     | weather.etl | Run 6 success: loaded=10815 dup=0 rejected=0 failed=0 (0.46s)
+2026-12-01 04:58:20,279 | INFO     | weather.etl | Run 7 success: loaded=10815 dup=0 rejected=0 failed=0 (0.58s)
+2026-12-01 04:58:21,010 | INFO     | weather.etl | Run 8 success: loaded=10815 dup=0 rejected=0 failed=0 (0.57s)
+2026-12-01 04:58:21,651 | INFO     | weather.etl | Run 9 success: loaded=10815 dup=0 rejected=0 failed=0 (0.48s)
+2026-12-01 04:58:22,289 | INFO     | weather.etl | Run 10 success: loaded=10815 dup=0 rejected=0 failed=0 (0.47s)
+2026-12-01 04:58:22,937 | INFO     | weather.etl | Run 11 success: loaded=10815 dup=0 rejected=0 failed=0 (0.47s)
+2026-12-01 04:58:23,541 | INFO     | weather.etl | Run 12 success: loaded=10815 dup=0 rejected=0 failed=0 (0.45s)
+2026-12-01 04:58:23,657 | INFO     | weather.etl | Run 13 success: loaded=1815 dup=0 rejected=0 failed=0 (0.09s)
+2026-12-01 04:58:23,786 | INFO     | weather.database | Schema ready at /home/claude/weather_pipeline/database/weather_data.db
+2026-12-01 04:58:23,786 | INFO     | weather.etl | Pipeline start: 15 cities
+2026-12-01 04:58:23,791 | INFO     | weather.etl | ALERT High humidity alert: Kochi (78% > 75% threshold)
+2026-12-01 04:58:23,795 | INFO     | weather.etl | Run 14 success: loaded=15 dup=0 rejected=0 failed=0 (0.01s)
+2026-12-01 04:58:23,930 | INFO     | weather.database | Schema ready at /home/claude/weather_pipeline/database/weather_data.db
+2026-12-01 04:58:23,930 | INFO     | weather.etl | Pipeline start: 3 cities
+2026-12-01 04:58:23,930 | ERROR    | weather.etl | Extract failed for Atlantis,IN: City not found: Atlantis,IN
+2026-12-01 04:58:23,936 | INFO     | weather.etl | Run 15 partial: loaded=0 dup=2 rejected=0 failed=1 (0.01s)
+2026-12-01 04:58:24,059 | INFO     | weather.database | Schema ready at /home/claude/weather_pipeline/database/weather_data.db
+2026-12-01 04:58:24,059 | INFO     | weather.etl | Pipeline start: 15 cities
+2026-12-01 04:58:24,063 | INFO     | weather.etl | ALERT High humidity alert: Kochi (76% > 75% threshold)
+2026-12-01 04:58:24,067 | INFO     | weather.etl | Run 16 success: loaded=15 dup=0 rejected=0 failed=0 (0.01s)
+2026-12-01 04:58:24,190 | INFO     | weather.database | Schema ready at /home/claude/weather_pipeline/database/weather_data.db
+2026-12-01 04:58:24,319 | INFO     | weather.database | Schema ready at /home/claude/weather_pipeline/database/weather_data.db
+2026-12-01 04:58:24,480 | INFO     | weather.database | Schema ready at /home/claude/weather_pipeline/database/weather_data.db
+2026-12-01 04:59:40,303 | INFO     | weather.database | Schema ready at /home/claude/weather_pipeline/database/weather_data.db
+2026-12-01 10:53:15,671 | INFO     | weather.database | Schema ready at C:\Users\Nanditha S\Downloads\weather_pipeline\weather_pipeline\database\weather_data.db
+2026-12-01 10:53:15,676 | INFO     | weather.etl | Pipeline start: 15 cities
+2026-12-01 10:53:15,715 | INFO     | weather.etl | Run 17 success: loaded=15 dup=0 rejected=0 failed=0 (0.04s)
+2026-12-01 10:54:14,338 | INFO     | weather.database | Schema ready at C:\Users\Nanditha S\Downloads\weather_pipeline\weather_pipeline\database\weather_data.db
+2026-12-01 10:54:36,150 | INFO     | weather.database | Schema ready at C:\Users\Nanditha S\Downloads\weather_pipeline\weather_pipeline\database\weather_data.db
+2026-12-01 10:54:54,875 | INFO     | weather.database | Schema ready at C:\Users\Nanditha S\Downloads\weather_pipeline\weather_pipeline\database\weather_data.db
+2026-12-01 10:55:44,648 | INFO     | weather.database | Schema ready at C:\Users\Nanditha S\Downloads\weather_pipeline\weather_pipeline\database\weather_data.db
+2026-12-01 10:55:56,715 | INFO     | weather.database | Schema ready at C:\Users\Nanditha S\Downloads\weather_pipeline\weather_pipeline\database\weather_data.db

@@ -1,0 +1,15 @@
+# systemd unit: sudo cp scripts/weather-pipeline.service /etc/systemd/system/ && sudo systemctl enable --now weather-pipeline
+[Unit]
+Description=Weather Data Pipeline (scheduler)
+After=network-online.target
+
+[Service]
+WorkingDirectory=/opt/weather_pipeline
+EnvironmentFile=/opt/weather_pipeline/.env
+ExecStart=/usr/bin/python3 -m src.main schedule
+Restart=on-failure
+RestartSec=30
+User=weather
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,97 @@
+WEATHER DATA PIPELINE SYSTEM
+=============================================
+
+📊 SYSTEM STATUS: RUNNING
+⏰ Last Run: 2026-12-01 05:23:15 UTC
+✅ Status: Successful
+📈 Records Processed: 15 of 15 cities
+
+🌤️ CURRENT WEATHER SNAPSHOT:
+---------------------------------
+📍 Ahmedabad: 24.3°C, 53% humidity, Clear sky  [2026-12-01 05:23:15 UTC]
+📍 Bengaluru: 24.16°C, 61% humidity, Clear sky  [2026-12-01 05:23:15 UTC]
+📍 Bhopal: 21.03°C, 59% humidity, Clear sky  [2026-12-01 05:23:15 UTC]
+📍 Chennai: 28.2°C, 72% humidity, Scattered clouds  [2026-12-01 05:23:15 UTC]
+📍 Delhi: 17.94°C, 51% humidity, Clear sky  [2026-12-01 05:23:15 UTC]
+📍 Guntur: 26.24°C, 61% humidity, Clear sky  [2026-12-01 05:23:15 UTC]
+📍 Hyderabad: 23.39°C, 48% humidity, Clear sky  [2026-12-01 05:23:15 UTC]
+📍 Jaipur: 19.61°C, 39% humidity, Clear sky  [2026-12-01 05:23:15 UTC]
+📍 Kochi: 28.29°C, 70% humidity, Scattered clouds  [2026-12-01 05:23:15 UTC]
+📍 Kolkata: 23.09°C, 65% humidity, Clear sky  [2026-12-01 05:23:15 UTC]
+📍 Lucknow: 18.73°C, 57% humidity, Clear sky  [2026-12-01 05:23:15 UTC]
+📍 Mumbai: 26.53°C, 63% humidity, Clear sky  [2026-12-01 05:23:15 UTC]
+📍 Nagpur: 20.35°C, 43% humidity, Clear sky  [2026-12-01 05:23:15 UTC]
+📍 Pune: 22.61°C, 50% humidity, Clear sky  [2026-12-01 05:23:15 UTC]
+📍 Visakhapatnam: 25.42°C, 60% humidity, Clear sky  [2026-12-01 05:23:15 UTC]
+
+📅 ALERTS (last 24h):
+• High humidity alert: Kochi (76% > 75% threshold)
+  (2 alert events total)
+
+📊 DATABASE STATISTICS:
+• Total records: 131,640
+• Cities tracked: 15
+• Data range: 2025-11-30 16:00:00 → 2026-12-01 05:23:15
+• Data coverage (24h): 97.9%
+• Runs (24h): 4  | partial/failed: 1
+• Last error: None
+
+🔄 NEXT SCHEDULED RUN: 2026-12-01 06:23:15 UTC
+
+
+HISTORICAL ANALYSIS
+=============================================
+
+1) Highest average temperature (top 5):
+   1. Chennai: 28.15°C (max 39.4°C)
+   2. Guntur: 27.66°C (max 40.2°C)
+   3. Visakhapatnam: 26.66°C (max 38.0°C)
+   4. Kochi: 26.66°C (max 36.3°C)
+   5. Mumbai: 26.65°C (max 37.5°C)
+
+2) 30-day temperature trend (°C/day, + = warming):
+   Lucknow         +0.010  (net +0.2°C over window)
+   Nagpur          +0.009  (net +0.4°C over window)
+   Delhi           +0.008  (net +0.1°C over window)
+   Visakhapatnam   +0.006  (net +0.2°C over window)
+   Jaipur          +0.005  (net +0.3°C over window)
+   Bhopal          +0.005  (net +0.3°C over window)
+   Chennai         +0.003  (net +0.1°C over window)
+   Kolkata         +0.003  (net -0.0°C over window)
+   Ahmedabad       +0.002  (net +0.2°C over window)
+   Mumbai          +0.002  (net +0.1°C over window)
+   Pune            +0.000  (net -0.3°C over window)
+   Hyderabad       +0.000  (net +0.2°C over window)
+   Guntur          +0.000  (net +0.2°C over window)
+   Bengaluru       -0.001  (net +0.2°C over window)
+   Kochi           -0.002  (net -0.5°C over window)
+
+3) Humidity vs rainfall (Pearson r):
+   Chennai         r = 0.286  (n=8,776)
+   Mumbai          r = 0.284  (n=8,776)
+   Visakhapatnam   r = 0.282  (n=8,776)
+   Kolkata         r = 0.278  (n=8,776)
+   ALL CITIES      r = 0.256  (n=131,640)
+
+4) Seasonal extremes (most extreme first):
+   Monsoon       range 30.1°C (min 8.9 / max 39.0), max rain 21.3 mm/h, hottest: Nagpur
+   Summer        range 23.8°C (min 18.5 / max 42.3), max rain 18.1 mm/h, hottest: Nagpur
+   Winter        range 26.7°C (min 8.9 / max 35.6), max rain 15.0 mm/h, hottest: Chennai
+   Post-monsoon  range 24.5°C (min 8.1 / max 32.6), max rain 15.7 mm/h, hottest: Kochi
+
+5) Peak temperature hour (local time):
+   Ahmedabad       15:00  (avg 31.68°C)
+   Bengaluru       14:00  (avg 27.62°C)
+   Bhopal          15:00  (avg 29.66°C)
+   Chennai         14:00  (avg 33.24°C)
+   Delhi           14:00  (avg 29.13°C)
+   Guntur          14:00  (avg 32.62°C)
+   Hyderabad       15:00  (avg 30.18°C)
+   Jaipur          14:00  (avg 29.64°C)
+   Kochi           14:00  (avg 31.63°C)
+   Kolkata         14:00  (avg 30.64°C)
+   Lucknow         14:00  (avg 29.63°C)
+   Mumbai          15:00  (avg 31.66°C)
+   Nagpur          14:00  (avg 31.11°C)
+   Pune            15:00  (avg 29.08°C)
+   Visakhapatnam   15:00  (avg 31.63°C)

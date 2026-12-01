@@ -1,0 +1,9 @@
+services:
+  weather-pipeline:
+    build: .
+    env_file: .env
+    restart: unless-stopped
+    volumes:
+      - ./database:/app/database
+      - ./logs:/app/logs
+      - ./reports:/app/reports
