@@ -103,10 +103,5 @@ python -m pytest -q        # 38 tests, < 1 s, no network needed
 ```
 See `docs/TESTING.md`.
 
-## Screenshots
-
-Terminal output captured from real runs is in `docs/SAMPLE_OUTPUT.md`; open `reports/dashboard.html` in a browser for the dashboard.
-Add your own screenshots to `docs/screenshots/` before submitting if your rubric requires images.
-
 ## Docs index
 `docs/ARCHITECTURE.md` · `docs/DATABASE_SCHEMA.md` · `docs/API_GUIDE.md` · `docs/ETL_WORKFLOW.md` · `docs/TESTING.md` · `docs/TROUBLESHOOTING.md` · `docs/DEPLOYMENT.md` · `docs/SAMPLE_OUTPUT.md`
